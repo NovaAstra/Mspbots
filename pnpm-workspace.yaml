@@ -1,0 +1,7 @@
+packages:
+  - core/*
+  - apps/*
+
+peerDependencyRules:
+  allowedVersions:
+    typescript: ">=5.9.0"
