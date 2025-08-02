@@ -3,15 +3,33 @@
   "version": "0.0.1",
   "type": "module",
   "private": true,
-  "sideEffects": false,
-  "main": "src/index.ts",
   "scripts": {
+    "stub": "pnpm unbuild --stub"
   },
-  "dependencies": {
-    "vue-demi": "^0.14.10"
+  "files": [
+    "dist"
+  ],
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "development": "./src/index.ts",
+      "default": "./dist/index.mjs"
+    }
+  },
+  "publishConfig": {
+    "exports": {
+      ".": {
+        "default": "./dist/index.mjs"
+      }
+    }
   },
   "devDependencies": {
-    "vite": "^7.0.6",
+    "@types/lodash-es": "^4.17.12",
+    "lodash-es": "^4.17.21",
+    "unbuild": "^3.6.0",
     "vue": "^3.5.18"
   }
 }

@@ -1,6 +1,6 @@
 packages:
-  - core/*
-  - apps/*
+  - core/**
+  - apps/**
 
 peerDependencyRules:
   allowedVersions:

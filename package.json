@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "postinstall": "pnpm -r run stub --if-present",
-    "preinstall": "npx only-allow pnpm"
+    "preinstall": "npx only-allow pnpm",
+    "dev:gatex": "pnpm --filter @mspbots-app/gatex dev"
   },
   "devDependencies": {
     "@types/node": "^24.1.0",

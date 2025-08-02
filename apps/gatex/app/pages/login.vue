@@ -1,7 +1,7 @@
 <script setup lang="ts">
-
+import { Button } from "@mspbots-core/components";
 </script>
 
 <template>
-  22
+  <Button>11</Button>
 </template>
