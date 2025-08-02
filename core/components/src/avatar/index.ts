@@ -1,1 +1,0 @@
-export { default as MAvatar } from "./src/avatar.vue"

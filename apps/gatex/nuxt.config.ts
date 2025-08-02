@@ -2,9 +2,23 @@ export default defineNuxtConfig({
   compatibilityDate: '2025-07-15',
   devtools: { enabled: true },
   modules: [
-    '@unocss/nuxt',
+    '@vueuse/nuxt',
+    '@pinia/nuxt',
+    'shadcn-nuxt',
+    '@nuxtjs/tailwindcss',
   ],
-  unocss: {
-    nuxtLayers: true,
+  shadcn: {
+    prefix: '',
+    componentDir: './components/ui'
+  },
+  components: [
+    {
+      path: '~/components',
+      pathPrefix: false,
+    },
+  ],
+  css: ['~/assets/css/tailwind.css'],
+  features: {
+    inlineStyles: false,
   },
 })
